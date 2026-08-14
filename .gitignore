@@ -1,0 +1,33 @@
+# Environment files
+.env
+**/.env
+
+# Python
+venv/
+.venv/
+**/venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+errorlog.txt
+*.log
+
+# React
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Vercel
+.vercel/
+
+# System
+.vscode/
+.DS_Store
+Thumbs.db
